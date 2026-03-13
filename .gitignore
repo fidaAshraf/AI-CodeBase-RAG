@@ -1,0 +1,35 @@
+## Build outputs
+bin/
+obj/
+
+## VS files
+.vs/
+*.user
+*.suo
+*.rsuser
+
+## Temp directories
+src/Api/wwwroot/.gitkeep
+
+## Rider
+.idea/
+
+## Environment / secrets — NEVER commit these
+appsettings.Development.json
+.env
+*.env.*
+secrets.json
+
+## Cloned repos temp (if stored locally)
+/tmp/ragsystem/
+
+## OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Test results
+TestResults/
+coverage/
+*.trx
+*.coveragexml
